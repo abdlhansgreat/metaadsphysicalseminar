@@ -4,17 +4,17 @@ Seminar: Ahmedabad, Friday 8 Jan 2027, ₹2,199. Checked live on 15 Dec by readi
 I could not edit them: the Hostinger connector has no websites on it, and I have no WordPress login.
 
 ## 1. Webinar page: https://lp.ipcstudiogrowth.in/ipc-1/ (Elementor page 4528)
-Pick one version, then I match the other side (the ads or the page):
-- Ads say: **45-minute, 50 free seats**
-- Page says: **60-minute, 100 seats**
+Decision (15 Dec): the page changes to match the ads. Ads stay as they are.
+- Ads say: **45-minute, 50 free seats** (final)
+- Page now says: 60-minute, 100 seats (must be changed)
 
 | # | Where | Now | Change to |
 |---|---|---|---|
-| a | Browser title, top badge, hero, popup, "Session ki details" | "Free 60-Minute Live Session", "Sirf 100 Seats" / "100 seats bachi hain" | Same numbers as the ads (or tell me to change the ads) |
+| a | Browser title, top badge, hero, popup, "Session ki details", seat counter, "Entry" box, form button text | "Free 60-Minute Live Session", "60 Minutes", "Sirf 100 Seats", "100 seats bachi hain", "Sirf 100 seats" | "Free 45-Minute Live Session", "45 Minutes", "Sirf 50 Seats", "50 seats bachi hain", "Sirf 50 seats". Search the page for "60" and "100" so none is missed. |
 | b | "Is Session Mein Kya Milega", item 02 | "Lucknow ke four-star hotel mein hone wale..." | "Ahmedabad ke four-star hotel mein hone wale..." |
 | c | "Problem Kya Hai" paragraph | "Chandigarh, Ludhiana, Mohali, Ambala, Amritsar — poore Ahmedabad mein..." | "Ahmedabad, Surat, Vadodara, Rajkot — poore Gujarat mein..." |
 | d | Testimonials | Rahul M., Kanpur (and others outside Gujarat) | Optional: swap for Gujarat names |
-| e | Session time | "11 AM · 60 Minutes" | Real time. Date is filled in by script: today, or tomorrow after 10 AM IST. A Zoom session must really run at that time every day. |
+| e | Session time | "11 AM · 60 Minutes" (also change to 45 Minutes, see row a) | Real time. Date is filled in by script: today, or tomorrow after 10 AM IST. A Zoom session must really run at that time every day. |
 
 ### Double-post fix (causes the blank/duplicate leads)
 Two scripts both post the form to Pabbly: the global one (no validation) and the popup one (validates).
